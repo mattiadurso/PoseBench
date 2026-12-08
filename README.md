@@ -165,6 +165,8 @@ You are now ready to benchmark your method against the state-of-the-art.
 
 ## 📜 License and Attribution
 
+PoseBench's own code is released under the IVC software license in [LICENSE](LICENSE).
+
 This repository provides wrapper code to interface with third-party research code and models. **Each downloaded project remains under its original author's license.** By using this tool, you are responsible for reviewing and complying with the licenses of the respective upstream authors.
 
 Parts of this repository's benchmarking logic are based on the work of [Emanuele Santellani](https://scholar.google.com/citations?user=1JwKYK8AAAAJ&hl=en).
